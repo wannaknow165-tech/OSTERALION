@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: 'Heebo', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes lion-breathe {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.008);
+  }
+}
+
+@keyframes lion-listen {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0px);
+  }
+  40% {
+    transform: rotate(-2.2deg) translateY(-2px);
+  }
+  75% {
+    transform: rotate(-1.5deg) translateY(-1px);
+  }
+}
+
+@keyframes lion-glance-chat {
+  0%, 100% {
+    transform: translateX(0px) rotate(0deg);
+  }
+  35% {
+    transform: translateX(5px) rotate(1.4deg);
+  }
+  70% {
+    transform: translateX(3px) rotate(0.8deg);
+  }
+}
+
+@keyframes lion-glance-score {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  35% {
+    transform: translateY(-6px) translateX(-4px) scale(1.015);
+  }
+  75% {
+    transform: translateY(-4px) translateX(-2px) scale(1.01);
+  }
+}
+
+@keyframes lion-celebrate {
+  0% {
+    transform: translateY(0px) scale(1);
+  }
+  25% {
+    transform: translateY(-16px) scale(1.055) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.04) rotate(1.5deg);
+  }
+  75% {
+    transform: translateY(-14px) scale(1.05) rotate(-0.8deg);
+  }
+  100% {
+    transform: translateY(0px) scale(1);
+  }
+}
+
+@keyframes lion-look-left {
+  0%, 100% {
+    transform: translateY(-12px) translateX(10px) scale(1.04) rotate(2.5deg);
+  }
+  50% {
+    transform: translateY(-14px) translateX(13px) scale(1.045) rotate(3deg);
+  }
+}
+
+.animate-lion-breathe {
+  animation: lion-breathe 4.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+.animate-lion-listen {
+  animation: lion-listen 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+.animate-lion-chat {
+  animation: lion-glance-chat 3.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+.animate-lion-score {
+  animation: lion-glance-score 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+.animate-lion-celebrate {
+  animation: lion-celebrate 1.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+.animate-lion-look-left {
+  animation: lion-look-left 2.5s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Remix Ostera Virtual Battle Host",
+  "description": "AI-powered virtual lion that hosts TikTok LIVE battles, analyzes real-time events, and interacts dynamically in multiple languages.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
